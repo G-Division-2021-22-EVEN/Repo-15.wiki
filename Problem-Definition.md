@@ -7,7 +7,7 @@
 
 1. The weight of the machine should not exceed 3 kg 
 2. The dimension of the machine should not exceed 15*15*15 cm^3
-3. The machine should be cost-efficient i.e in the range of Rs.4000
+3. The machine should be cost-efficient i.e, in the range of Rs.4000
 
 
 ### **_FUNCTIONS_**
